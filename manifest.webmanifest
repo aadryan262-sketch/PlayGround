@@ -1,0 +1,13 @@
+{
+  "name": "Wild Beasts — Mundo Selvagem",
+  "short_name": "Wild Beasts",
+  "description": "Explore o Bosque Brumoso, descubra criaturas e crie vínculos.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#18251f",
+  "theme_color": "#18251f",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
